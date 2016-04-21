@@ -1,0 +1,1 @@
+# This language is .mfk, Radical Entertainment's coding language for Pure3D. It works in LUA due to the mfk.lua file handling the scripts. The differences between mfk and lua is mfk has **;** at the end, while LUA doesn't have that. mfk uses **//** to ignore things while LUA uses **--**
